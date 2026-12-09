@@ -1,0 +1,5 @@
+# Settings and history live in %APPDATA%\GeminiImagenTray, never in this folder.
+*.log
+*.tmp
+output/
+.vscode/
